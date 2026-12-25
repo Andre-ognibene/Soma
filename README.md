@@ -36,21 +36,6 @@ Em `src/landscape.js`, uma sequência pseudoaleatória com semente fixa desenha 
 
 Os favoritos ficam disponíveis apenas no navegador e na origem em que foram salvos. O temporizador depende da execução da página e pode sofrer atraso se o dispositivo suspender a aba.
 
-## Publicação no GitHub Pages
-
-1. Crie um repositório vazio no GitHub com o nome soma.
-2. Na pasta do projeto, substitua SEU_USUARIO pelo seu usuário e execute
-
-```sh
-git init -b main
-git add .
-git commit -m "Adiciona Soma, mixer de sons ambientes"
-git remote add origin https://github.com/SEU_USUARIO/soma.git
-git push -u origin main
-```
-
-3. Em **Settings → Pages → Build and deployment → Source**, selecione **GitHub Actions**.
-4. Em **Actions → Publicar no GitHub Pages**, clique em **Run workflow** e escolha main. O endereço publicado aparecerá no resumo da execução. Os próximos envios para main publicam automaticamente.
 
 ## Verificação manual
 
